@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+void addValue(int arr[], int size, int value) {
+    for (int i = 0; i < size; i++) {
+        arr[i] += value;
+    }
+}
+
+int main() {
+    int arr2[] = {1, 2, 3};
+    int size2 = 3;
+
+    addValue(arr2, size2, 5);
+
+    cout << "Updated array: ";
+    for (int i = 0; i < size2; i++) {
+        cout << arr2[i] << " ";
+    }
+    cout << endl;
+
+    return 0;
+}
